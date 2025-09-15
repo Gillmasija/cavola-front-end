@@ -1,38 +1,62 @@
-.App {
-  text-align: center;
-}
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+body {
   display: flex;
+  width: 1728px;
+  height: 100vh;     
   flex-direction: column;
-  align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  align-items: center;
+  background: #FFF;
+  overflow: hidden;  
+  position: fixed;      
+  top: 0;
+  left: 0;
 }
-
-.App-link {
-  color: #61dafb;
+.navbar {
+  display: flex;
+  width: 1730.39px;
+  height: 147.804px;
+  padding: 12.017px 63.662px;
+  align-items: center;
+  gap: 266.768px;
 }
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.logo-img {
+  display: flex;
+  width: 225.964px;
+  height: 104.487px;
+  align-items: center;
+  gap: 9.001px;
+  flex-shrink: 0;
+  object-fit: contain;
+  background: transparent;
+} 
+.navbar-center {
+  display: flex;
+  padding: 12.017px 30.041px;
+  align-items: flex-start;
+  gap: 63.662px;
+  border-radius: 24.033px;
+  background: #F3F3F3;
+}
+.navbar-center a {
+  color: var(--Text-Black, #292121);
+  font-family: Raleway, sans-serif;
+  font-size: 22.918px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 38.197px; /* 166.667% */
+  text-decoration: none;
+}
+.green-button {
+  color: #FFF;
+  font-family: Raleway, sans-serif;
+  font-size: 22.918px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 38.197px; /* 166.667% */
+  background: #8DBA3A;
+  border: none;
+  border-radius: 32px;
+  padding: 12px 32px;
+  cursor: pointer;
+  transition: background 0.2s;
 }
