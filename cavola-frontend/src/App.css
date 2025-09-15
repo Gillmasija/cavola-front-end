@@ -1,0 +1,13 @@
+html, body {
+  scroll-behavior: smooth;
+}
+
+section {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+}
+
+.navbar .nav-link.active {
+  color: #0d6efd !important;
+}
